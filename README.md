@@ -70,7 +70,7 @@ I enjoy solving real-world problems through clean architecture, good engineering
 
 ## 🎓 Education
 
-- 🎓 **Cloud Development** — NBI Handelsakademin, Sweden (05/2026 - 10/2026)  
+- 🎓 **Cloud Development** , Sweden 2026 
   AWS Cloud, Cloud Architecture, Containers, Kubernetes, and scalable application development.
 
 - 🎓 **Backend Development** — Sundsgårdens Folkhögskola, Sweden (01/2026 - 05/2026)  
